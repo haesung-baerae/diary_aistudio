@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-hand: "Gaegu", cursive;
+}
+
+/* Warm Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfbf7;
+}
+::-webkit-scrollbar-thumb {
+  background: #e6dfd5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d3c9b9;
+}
+
+/* Base resets */
+body {
+  background-color: #faf6f0; /* Warm off-white parchment background */
+  color: #374151;
+  font-family: var(--font-sans);
+}
+
+/* Warm Theme Customizations for FullCalendar */
+.fc {
+  font-family: var(--font-sans);
+  --fc-border-color: #f5f0e6 !important;
+  --fc-today-bg-color: rgba(254, 243, 199, 0.45) !important; /* soft amber tint for today */
+}
+
+.fc .fc-toolbar-title {
+  font-size: 1.25rem !important;
+  font-weight: 700;
+  color: #4b3f2f; /* Deep warm brown-gray */
+  font-family: var(--font-sans);
+}
+
+.fc .fc-toolbar {
+  margin-bottom: 1.5rem !important;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .fc .fc-toolbar {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
+
+.fc .fc-button {
+  background-color: #ffffff !important;
+  border: 1px solid #f3ebe1 !important;
+  color: #5c4e3c !important;
+  font-weight: 500 !important;
+  text-transform: capitalize !important;
+  border-radius: 0.75rem !important;
+  padding: 0.4rem 0.85rem !important;
+  font-size: 0.875rem !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03) !important;
+  transition: all 0.2s ease !important;
+}
+
+.fc .fc-button:hover {
+  background-color: #faf5ee !important;
+  border-color: #e2d4c5 !important;
+  color: #3e3223 !important;
+}
+
+.fc .fc-button-active {
+  background-color: #efe6dc !important;
+  border-color: #d8c9b9 !important;
+  color: #3e3223 !important;
+}
+
+/* Day cells background custom styling */
+.fc .fc-daygrid-day {
+  background-color: #ffffff;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.fc .fc-daygrid-day:hover {
+  background-color: #fffaf0 !important; /* light warm yellow highlight on hover */
+}
+
+.fc .fc-daygrid-day-number {
+  color: #5c5549 !important;
+  font-weight: 500;
+  padding: 8px !important;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+}
+
+/* Header customization */
+.fc .fc-col-header-cell {
+  background-color: #fbfbf9;
+  padding: 0.6rem 0 !important;
+  font-weight: 600;
+  color: #8c7b6c;
+  font-size: 0.825rem;
+}
+
+.fc-col-header-cell-cushion {
+  text-decoration: none !important;
+  color: #8c7b6c !important;
+}
+
+/* Hide event default marker and text because we render a custom green dot */
+.fc-daygrid-event-harness {
+  margin-top: 1px !important;
+}
+.fc-event {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  pointer-events: none; /* Let clicks pass-through to cell */
+}
+

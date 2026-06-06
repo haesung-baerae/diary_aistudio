@@ -1,0 +1,6 @@
+{
+  "name": "자존감 다이어리",
+  "description": "오늘 잘한 일 3가지를 적으며 긍정적인 마음을 키우는 따뜻한 자존감 기록 다이어리",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
